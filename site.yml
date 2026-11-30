@@ -2,6 +2,5 @@
 - name: Test Playbook
   hosts: localhost
   tasks:
-    - name: Debug
-      ansible.builtin.debug:
-        msg: "Msg from Playbook"
+    - name: Show collection list
+      ansible.builtin.command: "ansible-galaxy collection list"
